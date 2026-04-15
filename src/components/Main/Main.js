@@ -36,7 +36,7 @@ export default function Main(){
                     <h2>Celebrate With A Lot Of Love</h2>
                     <p>In this holidays, celebrate with much love and peace, offering many blessings to our loved ones, friends and neighbors, wishing them a good Christmas message.</p>
 
-                    <button><a href="#">Send Good Wishes</a></button>
+                    <button><a href="/">Send Good Wishes</a></button>
 
                 </div>
                 <img src="./images/celebrate 1.png" alt="celebrate" />

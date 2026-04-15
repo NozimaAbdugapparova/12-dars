@@ -11,15 +11,15 @@ export default function Footer(){
             </div>
             <div class="second">
                 <h6>Our Services</h6>
-                <p><a href="#">Pricing</a></p>
-                <p><a href="#">Discounts</a></p>
-                <p><a href="#">Shipping mode</a></p>
+                <p><a href="/">Pricing</a></p>
+                <p><a href="/">Discounts</a></p>
+                <p><a href="/">Shipping mode</a></p>
             </div>
             <div class="second">
                 <h6>Support</h6>
-                <p><a href="#">FAQs</a></p>
-                <p><a href="#">Support centers</a></p>
-                <p><a href="#">Contact us</a></p>
+                <p><a href="/">FAQs</a></p>
+                <p><a href="/">Support centers</a></p>
+                <p><a href="/">Contact us</a></p>
             </div>
             <div class="last">
                 <h6>Available on</h6>
